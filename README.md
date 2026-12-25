@@ -11,3 +11,7 @@ I'm a backend engineer, so if I do my job well, you'll never notice it.
 🍿 [**boxoffice**](https://github.com/erikamarrazzo1/boxoffice): booking a cinema seat sounds easy, until the payment arrives twice, late, or never.
 
 📚 [**academy**](https://github.com/erikamarrazzo1/academy): a place to learn, where every part knows its own job and minds its own business.
+
+## 📫 Say hi
+
+[**LinkedIn**](https://www.linkedin.com/in/erikamarrazzo) &ensp;  ·  &ensp; [**Medium**](https://medium.com/@erikamarrazzo27)
